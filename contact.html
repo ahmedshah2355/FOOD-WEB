@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Food Website - Home</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Animate.css for text animation -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+<style>
+       /* Navbar Link Colors */
+    .navbar-dark .navbar-nav .nav-link {
+      color: white;
+    }
+
+    .navbar-dark .navbar-nav .nav-link:hover {
+      color: #ff9800;
+    }
+    body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f9fafb;
+    margin: 0;
+    padding: 0;
+  }
+
+  .thank-you-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #4a90e2 0%, #50e3c2 100%);
+    color: #fff;
+    text-align: center;
+    border-radius: 16px;
+    /* box-shadow: 0 12px 30px rgba(74, 144, 226, 0.4); */
+    margin-bottom: 60px;
+    transition: box-shadow 0.3s ease;
+  }
+
+
+
+  .thank-you-section h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    font-weight: 700;
+  }
+
+  .thank-you-section p {
+    font-size: 1.4rem;
+    max-width: 600px;
+    margin: 0 auto;
+    opacity: 0.9;
+  }
+
+  /* Contact Us Section */
+  .contact-us {
+    max-width: 700px;
+    margin: 0 auto 80px auto;
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    transition: box-shadow 0.3s ease;
+  }
+
+  .contact-us:hover {
+    box-shadow: 0 12px 36px rgba(0,0,0,0.18);
+  }
+
+  .contact-us h2 {
+    font-weight: 700;
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    text-align: center;
+    color: #222;
+  }
+
+  .contact-us form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .contact-us input,
+  .contact-us textarea {
+    padding: 14px 18px;
+    font-size: 1rem;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    resize: vertical;
+  }
+
+  .contact-us input:focus,
+  .contact-us textarea:focus {
+    outline: none;
+    border-color: #4a90e2;
+    box-shadow: 0 0 8px rgba(74, 144, 226, 0.4);
+  }
+
+  .contact-us textarea {
+    min-height: 120px;
+  }
+
+  .contact-us button {
+    align-self: center;
+    background: #4a90e2;
+    color: #fff;
+    font-weight: 600;
+    padding: 14px 40px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 6px 15px rgba(74, 144, 226, 0.5);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+  }
+
+  .contact-us button:hover {
+    background: #357ABD;
+    box-shadow: 0 10px 20px rgba(53, 122, 189, 0.6);
+    transform: translateY(-3px);
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .thank-you-section h1 {
+      font-size: 2.8rem;
+    }
+
+    .contact-us {
+      padding: 30px 20px;
+    }
+  }
+  .conse{
+    background: 
+  linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+  url('https://royalmahal.co.uk/storage/2023/01/indian-restaurant-scaled-e1670322083921.jpg');
+background-size: cover;
+background-position: center;
+  }
+</style>
+<body>
+    
+
+<!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Foodies</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="product.html">Product</a></li>
+          <li class="nav-item"><a class="nav-link" href="order.html">Order</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <section class="thank-you-section conse">
+  <h1>Thank You for Visiting Our Website</h1>
+  <p>We appreciate your time and interest. If you have any questions or want to get in touch, please use the contact form below. We're here to help!</p>
+</section>
+
+<!-- Contact Us Section -->
+<section class="contact-us">
+  <h2>Contact Us</h2>
+  <form action="#" method="post" autocomplete="off">
+    <input type="text" name="name" placeholder="Your Name" required />
+    <input type="email" name="email" placeholder="Your Email" required />
+    <textarea name="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+  <!-- Footer -->
+<footer class="bg-dark text-light pt-5 pb-3">
+  <div class="container">
+    <div class="row">
+
+      <!-- About -->
+      <div class="col-12 col-md-3 mb-4">
+        <h5 class="mb-3">About Us</h5>
+        <p>
+          DeliciousFood is your go-to place for fresh and tasty meals delivered right to your door.
+          Quality, taste, and service are our top priorities.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-12 col-md-3 mb-4">
+        <h5 class="mb-3">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="products.html" class="text-light text-decoration-none">Products</a></li>
+          <li><a href="order.html" class="text-light text-decoration-none">Order</a></li>
+          <li><a href="contact.html" class="text-light text-decoration-none">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-12 col-md-3 mb-4">
+        <h5 class="mb-3">Contact</h5>
+        <p><i class="bi bi-geo-alt-fill me-2"></i>123 Food Street, Flavor Town</p>
+        <p><i class="bi bi-telephone-fill me-2"></i>+1 234 567 890</p>
+        <p><i class="bi bi-envelope-fill me-2"></i>info@deliciousfood.com</p>
+      </div>
+
+      <!-- Social Media -->
+      <div class="col-12 col-md-3 mb-4">
+        <h5 class="mb-3">Follow Us</h5>
+        <a href="#" class="text-light me-3 fs-4"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-light me-3 fs-4"><i class="bi bi-twitter"></i></a>
+        <a href="#" class="text-light me-3 fs-4"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-light fs-4"><i class="bi bi-youtube"></i></a>
+      </div>
+
+    </div>
+
+    <hr class="border-light">
+
+    <div class="text-center small">
+      &copy; 2025 DeliciousFood. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>

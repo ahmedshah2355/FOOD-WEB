@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Food Website - Home</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Animate.css for text animation -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+<style>
+       /* Navbar Link Colors */
+    .navbar-dark .navbar-nav .nav-link {
+      color: white;
+    }
+
+    .navbar-dark .navbar-nav .nav-link:hover {
+      color: #ff9800;
+    }
+      body {
+      background: #f8f9fa;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+    }
+    .order-container {
+      max-width: 700px;
+      margin: 50px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+    }
+    .product-img {
+      max-width: 120px;
+      border-radius: 12px;
+      object-fit: cover;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+    .product-name {
+      font-weight: 700;
+      font-size: 1.3rem;
+    }
+    .price {
+      color: #2a9d8f;
+      font-weight: 600;
+      font-size: 1.25rem;
+    }
+    .subtotal-row {
+      border-top: 2px solid #dee2e6;
+      margin-top: 30px;
+      padding-top: 20px;
+      font-weight: 700;
+      font-size: 1.3rem;
+      display: flex;
+      justify-content: space-between;
+      color: #264653;
+    }
+    .btn-checkout {
+      margin-top: 30px;
+      width: 100%;
+      font-weight: 700;
+      background-color: #2a9d8f;
+      border: none;
+      padding: 12px;
+      border-radius: 8px;
+      transition: background-color 0.3s ease;
+    }
+    .btn-checkout:hover {
+      background-color: #21867a;
+    }
+</style>
+<body>
+    
+
+<!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Foodies</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="product.html">Product</a></li>
+          <li class="nav-item"><a class="nav-link" href="order.html">Order</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+   <div class="order-container">
+    <h2 class="mb-4 text-center">Pricing</h2>
+    
+    <!-- Product List -->
+    <div class="d-flex align-items-center mb-4">
+      <img src="https://thumbs.dreamstime.com/b/print-399338684.jpg" alt="Product Image" class="product-img me-4" />
+      <div>
+        <div class="product-name">Juicy Burger</div>
+        <div class="price">$120.00</div>
+      </div>
+    </div>
+
+    <div class="d-flex align-items-center mb-4">
+      <img src="https://media.istockphoto.com/id/519526540/photo/slice-of-hot-pizza.jpg?s=612x612&w=0&k=20&c=1pWV8ZO0vp1Ag7EywJ02yXdW73u3ODlxPYfeO-4EzyU=" alt="Product Image" class="product-img me-4" />
+      <div>
+        <div class="product-name">Cheesy Pizza</div>
+        <div class="price">$250.00</div>
+      </div>
+    </div>
+
+    <div class="d-flex align-items-center mb-4">
+      <img src="https://i0.wp.com/hardcoreitalians.blog/wp-content/uploads/2020/07/tagliatellabolo.jpg?fit=1300%2C566&ssl=1" alt="Product Image" class="product-img me-4" />
+      <div>
+        <div class="product-name">Italian Pasta</div>
+        <div class="price">$90.00</div>
+      </div>
+    </div>
+
+    <!-- Subtotal Row -->
+    <div class="subtotal-row">
+      <div>Subtotal</div>
+      <div>$460.00</div>
+    </div>
+
+    <button class="btn btn-checkout"><a href="thankyou.html" class="btn btn-checkout">Proceed to Checkout</a></button>
+  </div>
+  <!-- Footer -->
+<footer class="bg-dark text-light pt-5 pb-3">
+  <div class="container">
+    <div class="row">
+
+      <!-- About -->
+      <div class="col-12 col-md-3 mb-4">
+        <h5 class="mb-3">About Us</h5>
+        <p>
+          DeliciousFood is your go-to place for fresh and tasty meals delivered right to your door.
+          Quality, taste, and service are our top priorities.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-12 col-md-3 mb-4">
+        <h5 class="mb-3">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="products.html" class="text-light text-decoration-none">Products</a></li>
+          <li><a href="order.html" class="text-light text-decoration-none">Order</a></li>
+          <li><a href="contact.html" class="text-light text-decoration-none">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-12 col-md-3 mb-4">
+        <h5 class="mb-3">Contact</h5>
+        <p><i class="bi bi-geo-alt-fill me-2"></i>123 Food Street, Flavor Town</p>
+        <p><i class="bi bi-telephone-fill me-2"></i>+1 234 567 890</p>
+        <p><i class="bi bi-envelope-fill me-2"></i>info@deliciousfood.com</p>
+      </div>
+
+      <!-- Social Media -->
+      <div class="col-12 col-md-3 mb-4">
+        <h5 class="mb-3">Follow Us</h5>
+        <a href="#" class="text-light me-3 fs-4"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-light me-3 fs-4"><i class="bi bi-twitter"></i></a>
+        <a href="#" class="text-light me-3 fs-4"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-light fs-4"><i class="bi bi-youtube"></i></a>
+      </div>
+
+    </div>
+
+    <hr class="border-light">
+
+    <div class="text-center small">
+      &copy; 2025 DeliciousFood. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Food Website - Home</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Animate.css for text animation -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+<style>
+       /* Navbar Link Colors */
+    .navbar-dark .navbar-nav .nav-link {
+      color: white;
+    }
+
+    .navbar-dark .navbar-nav .nav-link:hover {
+      color: #ff9800;
+    }
+    .modern-card {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+    background-color: #fff;
+  }
+
+  .modern-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  }
+
+  .modern-card img {
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+  }
+
+  .modern-card .card-body {
+    padding: 20px;
+  }
+
+  .modern-card .btn {
+    border-radius: 50px;
+    padding: 10px 24px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+  }
+
+  .modern-card .btn:hover {
+    background-color: #0d6efd;
+    color: #fff;
+  }
+
+  .price-tag {
+    margin-top: 12px;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #198754; /* Bootstrap success green */
+  }
+      
+</style>
+<body>
+    
+
+<!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Foodies</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="product.html">Product</a></li>
+          <li class="nav-item"><a class="nav-link" href="order.html">Order</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <div class="container my-5">
+  <div class="row g-4">
+
+    <!-- Repeat this card 20 times with different images, titles & prices -->
+    <div class="col-12 col-lg-6 col-xl-4">
+      <div class="card modern-card h-100">
+        <img src="https://thumbs.dreamstime.com/b/print-399338684.jpg" class="card-img-top" alt="Burger">
+        <div class="card-body text-center">
+          <h5 class="card-title">Juicy Burger</h5>
+          <a href="order.html" class="btn btn-outline-primary">Order Now</a>
+          <div class="price-tag">$8.99</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-lg-6 col-xl-4">
+      <div class="card modern-card h-100">
+        <img src="https://media.istockphoto.com/id/519526540/photo/slice-of-hot-pizza.jpg?s=612x612&w=0&k=20&c=1pWV8ZO0vp1Ag7EywJ02yXdW73u3ODlxPYfeO-4EzyU=" class="card-img-top" alt="Pizza">
+        <div class="card-body text-center">
+          <h5 class="card-title">Cheesy Pizza</h5>
+          <a href="order.html" class="btn btn-outline-primary">Order Now</a>
+          <div class="price-tag">$12.50</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Add more cards below - total 20 cards -->
+    <!-- Sample placeholders for demo -->
+
+    <div class="col-12 col-lg-6 col-xl-4">
+      <div class="card modern-card h-100">
+        <img src="https://i0.wp.com/hardcoreitalians.blog/wp-content/uploads/2020/07/tagliatellabolo.jpg?fit=1300%2C566&ssl=1" class="card-img-top" alt="Pasta">
+        <div class="card-body text-center">
+          <h5 class="card-title">Italian Pasta</h5>
+          <a href="order.html" class="btn btn-outline-primary">Order Now</a>
+          <div class="price-tag">$10.25</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- More cards with different images & prices -->
+    <div class="col-12 col-lg-6 col-xl-4">
+      <div class="card modern-card h-100">
+        <img src="https://images.squarespace-cdn.com/content/v1/56b957c5d51cd446dcdb43d8/1501422089867-2WYCF47MK0VDIV5VR9PC/Moroccan+Middle+Eastern+Salad-4.jpg" class="card-img-top" alt="Salad">
+        <div class="card-body text-center">
+          <h5 class="card-title">Healthy Salad</h5>
+          <a href="order.html" class="btn btn-outline-primary">Order Now</a>
+          <div class="price-tag">$7.99</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Continue adding more cards (just duplicate above block with different details) -->
+
+    <!-- 5 -->
+    <div class="col-12 col-lg-6 col-xl-4">
+      <div class="card modern-card h-100">
+        <img src="https://blog.wilton.com/wp-content/uploads/sites/2/2022/06/strawberry-pretzel-dessert-recipe.jpg" class="card-img-top" alt="Dessert">
+        <div class="card-body text-center">
+          <h5 class="card-title">Tasty Dessert</h5>
+          <a href="order.html" class="btn btn-outline-primary">Order Now</a>
+          <div class="price-tag">$6.50</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6 -->
+    <div class="col-12 col-lg-6 col-xl-4">
+      <div class="card modern-card h-100">
+        <img src="https://thumbs.dreamstime.com/b/cocktail-fruits-refreshment-multicolor-fruit-ice-lemon-mint-bar-night-club-party-soft-drinks-black-296952961.jpg" class="card-img-top" alt="Drinks">
+        <div class="card-body text-center">
+          <h5 class="card-title">Refreshing Drinks</h5>
+          <a href="order.html" class="btn btn-outline-primary">Order Now</a>
+          <div class="price-tag">$3.99</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7 -->
+    <div class="col-12 col-lg-6 col-xl-4">
+      <div class="card modern-card h-100">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgs-l9H_ZDO1Cacls71uk2b_gntaMg8RehiA&s" class="card-img-top" alt="Sushi">
+        <div class="card-body text-center">
+          <h5 class="card-title">Fresh Sushi</h5>
+          <a href="order.html" class="btn btn-outline-primary">Order Now</a>
+          <div class="price-tag">$15.00</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 8 -->
+    <div class="col-12 col-lg-6 col-xl-4">
+      <div class="card modern-card h-100">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtCZNW9J5pAeYK5FVTOlmorgr-cpGD2vHeqQ&s" class="card-img-top" alt="Steak">
+        <div class="card-body text-center">
+          <h5 class="card-title">Grilled Steak</h5>
+          <a href="order.html" class="btn btn-outline-primary">Order Now</a>
+          <div class="price-tag">$22.50</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 9 -->
+    <div class="col-12 col-lg-6 col-xl-4">
+      <div class="card modern-card h-100">
+        <img src="https://www.princes.co.uk/wp-content/uploads/sites/14/2025/04/Princes_TunaMeltClubSandwich_1x1_v01-scaled-1-800x800.jpg" class="card-img-top" alt="Sandwich">
+        <div class="card-body text-center">
+          <h5 class="card-title">Club Sandwich</h5>
+          <a href="order.html" class="btn btn-outline-primary">Order Now</a>
+          <div class="price-tag">$9.99</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 10 -->
+    <div class="col-12 col-lg-6 col-xl-4">
+      <div class="card modern-card h-100">
+        <img src="https://i.ebayimg.com/images/g/LGkAAOSwjJ5kZh9e/s-l1200.jpg" class="card-img-top" alt="Noodles">
+        <div class="card-body text-center">
+          <h5 class="card-title">Spicy Noodles</h5>
+          <a href="order.html" class="btn btn-outline-primary">Order Now</a>
+          <div class="price-tag">$8.50</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 11 -->
+    <div class="col-12 col-lg-6 col-xl-4">
+      <div class="card modern-card h-100">
+        <img src="https://beautycornerca.com/cdn/shop/files/77d6b91362a8767db0c67362365f3677_757x757_aad5d0a2-d768-4119-a44a-d49146b213f7_800x.png?v=1722873051" class="card-img-top" alt="BBQ">
+        <div class="card-body text-center">
+          <h5 class="card-title">BBQ Ribs</h5>
+          <a href="order.html" class="btn btn-outline-primary">Order Now</a>
+          <div class="price-tag">$19.99</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 12 -->
+    <div class="col-12 col-lg-6 col-xl-4">
+      <div class="card modern-card h-100">
+        <img src="https://www.thefreshfishshop.com/cdn/shop/files/plattermed.signaturehighresolution-1_800x.jpg?v=1732461723" class="card-img-top" alt="Seafood">
+        <div class="card-body text-center">
+          <h5 class="card-title">Seafood Platter</h5>
+          <a href="order.html" class="btn btn-outline-primary">Order Now</a>
+          <div class="price-tag">$24.99</div>
+        </div>
+      </div>
+    </div>
+
+  
+  <!-- Footer -->
+<footer class="bg-dark text-light pt-5 pb-3">
+  <div class="container">
+    <div class="row">
+
+      <!-- About -->
+      <div class="col-12 col-md-3 mb-4">
+        <h5 class="mb-3">About Us</h5>
+        <p>
+          DeliciousFood is your go-to place for fresh and tasty meals delivered right to your door.
+          Quality, taste, and service are our top priorities.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-12 col-md-3 mb-4">
+        <h5 class="mb-3">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="products.html" class="text-light text-decoration-none">Products</a></li>
+          <li><a href="order.html" class="text-light text-decoration-none">Order</a></li>
+          <li><a href="contact.html" class="text-light text-decoration-none">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-12 col-md-3 mb-4">
+        <h5 class="mb-3">Contact</h5>
+        <p><i class="bi bi-geo-alt-fill me-2"></i>123 Food Street, Flavor Town</p>
+        <p><i class="bi bi-telephone-fill me-2"></i>+1 234 567 890</p>
+        <p><i class="bi bi-envelope-fill me-2"></i>info@deliciousfood.com</p>
+      </div>
+
+      <!-- Social Media -->
+      <div class="col-12 col-md-3 mb-4">
+        <h5 class="mb-3">Follow Us</h5>
+        <a href="#" class="text-light me-3 fs-4"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-light me-3 fs-4"><i class="bi bi-twitter"></i></a>
+        <a href="#" class="text-light me-3 fs-4"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-light fs-4"><i class="bi bi-youtube"></i></a>
+      </div>
+
+    </div>
+
+    <hr class="border-light">
+
+    <div class="text-center small">
+      &copy; 2025 DeliciousFood. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
